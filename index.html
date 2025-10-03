@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 6</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style>
+    html{
+  scroll-behavior: smooth;
+    }
+    .active{
+        background: #422AD5;
+        color:white;
+    }
+    
+</style>
+</head>
+<body>
+ <header class="bg-[#C6BDBD20] ">
+        <nav class="w-11/12 mx-auto flex justify-between py-2  ">
+            <div class="logo flex">
+                <h2 class="font-semibold">English</h2>
+                <img class="w-6 h-6"  src="assets/logo.png" alt=""> <h2 class="font-semibold">জানালা</h2>
+            </div>
+            <div class="">
+               <a href="#faq"> <button class="btn btn-sm  border-[#422AD5] text-[#422AD5] "><img src="assets/fa-circle-question.png" alt="">FAQ</button></a>
+                <a href="#learn"><button class="btn btn-sm border-[#422AD5] text-[#422AD5]"><img src="assets/fa-book-open.png" alt="">Learn</button></a>
+                <button class="btn btn-sm  border-[#422AD5] text-[#422AD5]"><img src="assets/fa-arrow-right-from-bracket.png" alt="">Logout</button>
+            </div>
+        </nav>
+    </header>
+    <!--Banner section-->
+    <section >
+      <div class=" mx-auto flex justify-between py-2  w-11/12 ">
+        <div class=" pt-27">
+            <h6 class="text-4xl font-bold pb-5"><span class="text-[#00BCFF]">English</span> is Easy!!</h6>
+            <h1 class="text-sm text-[#18181B5] pb-2  text-gray-500">আজ থেকে আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা <br>
+                আপনার দক্ষতা বাড়াতে চান, আমাদের  Interactive Lessons আপনাকে নিয়ে <br>
+                যাবে অন্য একটি Level এ  </h1>
+                <div class=" flex flex-col gap-3">
+                <input  type="text" placeholder=" Enter Your Name" class="input input-sm" />
+                <input  type="password" placeholder=".........." class="input input-sm" />
+                <button class="btn btn-sm btn-primary w-25">Get Started</button>
+                </div>
+        </div>
+        <div>
+            <img class="w-[500px]" src="assets/hero-student.png" alt="">
+        </div>
+      </div>
+    </section>
+    <!--Vocabulary section-->
+    <section id="learn">
+      <h6 class="text-4xl font-bold pb-3 text-center pt-20"><span class="text-[#00BCFF]">Let's </span>Learn English</h6>  <nav id="lesson-container" class="flex py-5 justify-center gap-5 ">
+       
+     </nav>
+      
+     <div id="card-container" class="mx-10  bg-[#C6BDBD20] grid grid-cols-3">
+     
+<div class=" col-span-full text-center p-20 bg-[#C6BDBD20] m-10  rounded-md"> 
+      <p class="text-sm text-gray-500 ">আপনি এখানে কোন Lesson Select  করুন </p>
+      <p class="text-2xl font-semibold">একটি Lesson Select করুন</p>
+     </div>
+</div>
+
+    </section>
+
+    <!--modal-->
+
+<dialog id="word_details" class="modal">
+  <div class="modal-box">
+    <div id="details-container">
+   
+    </div>
+    <div class="modal-action">
+      <form method="dialog">
+        <button class="btn btn-sm bg-[#422AD5] text-white">Complete Learning </button>
+      </form>
+    </div>
+    
+  </div>
+</dialog>
+
+    <!--Faq section-->
+    <section class="mt-11 pt-20 pb-20" id="faq" >
+         <h6 class="text-4xl font-bold pb-5 text-center"><span class="text-[#00BCFF]">Frequently</span> Asked Question</h6>
+        <div class="p-10  ">
+        <div class="collapse collapse-plus bg-base-100 border border-base-300 bg-[#C6BDBD20] ">
+  <input type="radio" name="my-accordion-3" checked="checked" />
+  <div class="collapse-title font-semibold"> The difference between var, let, and const.</div>
+  <div class="collapse-content text-sm">In JavaScript, var is function-scoped, can be re-declared and re-assigned, 
+    but may cause unexpected behavior due to hoisting. let is block-scoped, can be re-assigned but not re-declared in the same scope. const is also
+     block-scoped and cannot be re-assigned or re-declared, making it ideal for constants. 
+    Modern code prefers let for changeable variables and const for values that shouldn’t change.</div>
+</div>
+<div class="collapse collapse-plus bg-base-100 border border-base-300 mt-3 bg-[#C6BDBD20] ">
+  <input type="radio" name="my-accordion-3" />
+  <div class="collapse-title font-semibold">The difference between map(), forEach(), and filter().</div>
+  <div class="collapse-content text-sm">In JavaScript, forEach() is used to iterate over an array and perform actions on each element but does not return a new array. 
+    map() transforms each element and returns a new array with the results, leaving the original array unchanged. filter() creates a 
+    new array containing only the elements that meet a specified condition. Essentially, 
+    forEach() is for side effects, map() is for transforming data, and filter() is for selecting data.</div>
+</div>
+<div class="collapse collapse-plus bg-base-100 border border-base-300 mt-3  bg-[#C6BDBD20] ">
+  <input type="radio" name="my-accordion-3" />
+  <div class="collapse-title font-semibold">Explain arrow functions and how they are different from regular functions?</div>
+  <div class="collapse-content text-sm">Arrow functions are a concise way to write functions using =>. Unlike regular functions, they do not have their own this
+     and cannot be used as constructors. Regular functions have their own this, can be hoisted, and can be used with new.
+     Arrow functions are ideal for short, simple functions and avoid this binding issues in nested functions.</div>
+</div>
+<div class="collapse collapse-plus bg-base-100 border border-base-300 mt-3 bg-[#C6BDBD20] ">
+  <input type="radio" name="my-accordion-3" />
+  <div class="collapse-title font-semibold">How JavaScript Promises work?</div>
+  <div class="collapse-content text-sm">A JavaScript Promise represents the result of an asynchronous operation that may succeed or fail. It has three states: 
+    pending (not finished), fulfilled (success), and rejected (failure). You create a promise with new Promise((resolve, reject) => { … }), use resolve() to return a value, 
+    and reject() to return an error. .then() handles success, .catch() handles failure, 
+    nd promises allow chaining multiple async operations without nested callbacks.</div>
+</div>
+<div class="collapse collapse-plus bg-base-100 border border-base-300 mt-3 bg-[#C6BDBD20] ">
+  <input type="radio" name="my-accordion-3" />
+  <div class="collapse-title font-semibold">How closures work in JavaScript?</div>
+  <div class="collapse-content text-sm">A closure in JavaScript occurs when a function remembers variables from 
+    its outer scope even after that outer function has finished executing. This allows the inner function to access and modify those variables. Closures are useful for maintaining
+     private data, creating function factories, and preserving state across function calls.</div>
+</div>
+</div>
+    </section>
+    <!--Footer-->
+<footer class="w-full border-t border-[#FFEBEB]  p-10 flex flex-col md:flex-row justify-between">
+  <div class="mb-6 md:mb-0">
+    <div class="flex items-center space-x-2 mb-4">
+      <h2 class="font-semibold text-lg">English</h2>
+      <img class="w-6 h-6" src="assets/logo.png" alt="Logo">
+      <h2 class="font-semibold text-lg">জানালা</h2>
+    </div>
+    <p class="text-sm text-gray-700">
+      ইংরেজি শিখুন সহজে <br />
+      Providing ED-Tech Application since 2025
+    </p>
+  </div>
+  <div class="text-left">
+    <h6 class="font-semibold mb-2 text-gray-500">Follow Us</h6>
+    <div class="flex gap-4">
+      <img src="assets/fb-thumb.png" alt="Facebook" class="w-6 h-6">
+      <img src="assets/github-thumb.png" alt="GitHub" class="w-6 h-6">
+      <img src="assets/instagram-thumb.png" alt="Instagram" class="w-6 h-6">
+    </div>
+  </div>
+</footer>
+
+
+
+    <script src="index.js"></script>
+</body>
+</html>
